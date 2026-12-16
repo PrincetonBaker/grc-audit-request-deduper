@@ -1,0 +1,5 @@
+request_id,current_evidence,question
+SOC-014,EV08,Does the annual risk assessment show that significant changes were assessed or are change-specific records needed?
+ISO-025,EV41,Do customer contracts cover all legal requirements or is a legal obligations register needed?
+HIP-006,EV02,Is workforce clearance shown by screening or by access authorization (EV15)?
+HIP-026,EV31,Encryption at rest does not by itself show protection from improper alteration. Is a separate integrity item needed?

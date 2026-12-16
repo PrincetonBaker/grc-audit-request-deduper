@@ -1,0 +1,127 @@
+request_id,framework,confidence,request,wants,mapped_to,evidence_title
+HIP-006,HIPAA,low,Show workforce clearance before access to ePHI,sample,EV02,New hire roster with background checks and agreements
+SOC-014,SOC 2,low,Show significant business or system changes were risk assessed,record,EV08,Risk assessment and risk register
+HIP-026,HIPAA,low,Show ePHI is protected from improper alteration,config,EV31,Encryption at rest and key management configuration
+ISO-025,ISO 27001,low,List legal and contractual security requirements,list,EV41,Customer contracts and business associate agreements
+ISO-028,ISO 27001,medium,"For sampled hires, show employment terms cover security",sample,EV02,New hire roster with background checks and agreements
+SOC-006,SOC 2,medium,Show how violations of security policy are sanctioned,document,EV06,Disciplinary policy
+SOC-017,SOC 2,medium,Provide technology control policies,document,EV07,Information security policy set with approvals
+ISO-013,ISO 27001,medium,Provide the access control policy,document,EV07,Information security policy set with approvals
+HIP-030,HIPAA,medium,Provide security policies and procedures in writing,record,EV07,Information security policy set with approvals
+SOC-013,SOC 2,medium,Show fraud scenarios were considered in the risk assessment,record,EV08,Risk assessment and risk register
+SOC-007,SOC 2,medium,Show how control performance data is gathered and reviewed,record,EV11,Internal audit and control monitoring results
+HIP-016,HIPAA,medium,Provide the periodic security evaluation,record,EV11,Internal audit and control monitoring results
+SOC-011,SOC 2,medium,Provide the system description and service commitments,document,EV13,"Scope, system description and Statement of Applicability"
+ISO-014,ISO 27001,medium,"For sampled identities, show the registration record",sample,EV15,Joiner and access change tickets
+ISO-017,ISO 27001,medium,"For sampled leavers, show rights were revoked",sample,EV16,Leaver access removal tickets
+HIP-009,HIPAA,medium,Show access to ePHI is reviewed and modified,record,EV17,Periodic user access review
+ISO-015,ISO 27001,medium,Show authentication secret requirements are enforced,config,EV19,"SSO, MFA and password configuration"
+HIP-020,HIPAA,medium,Track hardware and media that hold ePHI,list,EV20,Asset and device inventory
+HIP-023,HIPAA,medium,Show sessions lock or log off automatically,config,EV21,"Endpoint protection, disk encryption and screen lock report"
+SOC-037,SOC 2,medium,Show recovery actions and lessons learned for incidents,record,EV28,Incident register with tickets and postmortems
+ISO-012,ISO 27001,medium,Show information transfer is protected,config,EV30,Encryption in transit configuration
+ISO-043,ISO 27001,medium,Show how cryptography and keys are managed,config,EV31,Encryption at rest and key management configuration
+SOC-040,SOC 2,medium,Provide plans for handling business disruption,document,EV34,Business continuity and DR plan
+HIP-014,HIPAA,medium,Provide the emergency mode operation plan,document,EV34,Business continuity and DR plan
+SOC-032,SOC 2,medium,Show configuration drift from baselines is detected,config,EV36,Hardening baseline and configuration drift report
+SOC-046,SOC 2,medium,Show how confidential data is classified,document,EV42,"Privacy notice, data classification and handling rules"
+ISO-026,ISO 27001,medium,Show how records are retained and protected,document,EV43,Data retention schedule and deletion records
+HIP-031,HIPAA,medium,Show documentation is retained for six years,document,EV43,Data retention schedule and deletion records
+SOC-009,SOC 2,medium,Show how security responsibilities and changes are told to staff,record,EV48,External and internal security communications
+SOC-010,SOC 2,medium,Show how customers are told about security commitments and incidents,record,EV48,External and internal security communications
+SOC-001,SOC 2,high,Show staff acknowledged the code of conduct this period,record,EV01,Code of conduct and signed acknowledgments
+SOC-004,SOC 2,high,"For sampled new hires, show background check completion",sample,EV02,New hire roster with background checks and agreements
+ISO-027,ISO 27001,high,"For sampled hires, show screening was done",sample,EV02,New hire roster with background checks and agreements
+SOC-005,SOC 2,high,List staff and their security training completion dates,list,EV03,Security and privacy training completion
+ISO-029,ISO 27001,high,Provide awareness training records,list,EV03,Security and privacy training completion
+HIP-010,HIPAA,high,Provide training records for the workforce,list,EV03,Security and privacy training completion
+SOC-003,SOC 2,high,Provide the org chart and security reporting lines,document,EV04,"Org chart, security roles and job descriptions"
+ISO-009,ISO 27001,high,Show information security roles are assigned,document,EV04,"Org chart, security roles and job descriptions"
+HIP-005,HIPAA,high,Identify the designated security official,document,EV04,"Org chart, security roles and job descriptions"
+ISO-031,ISO 27001,high,"For sampled leavers, show post-employment duties were communicated",sample,EV05,Terminations list with exit checklists
+ISO-030,ISO 27001,high,Provide the disciplinary process,document,EV06,Disciplinary policy
+HIP-003,HIPAA,high,Provide the workforce sanction policy,document,EV06,Disciplinary policy
+SOC-008,SOC 2,high,Provide the approved security policies available to staff,document,EV07,Information security policy set with approvals
+SOC-018,SOC 2,high,Show annual review and approval of policies,record,EV07,Information security policy set with approvals
+ISO-008,ISO 27001,high,Provide approved policies with last review date,record,EV07,Information security policy set with approvals
+SOC-012,SOC 2,high,Provide the current annual risk assessment,record,EV08,Risk assessment and risk register
+ISO-002,ISO 27001,high,Provide the risk assessment method and results,record,EV08,Risk assessment and risk register
+HIP-001,HIPAA,high,Provide the security risk analysis covering ePHI,record,EV08,Risk assessment and risk register
+ISO-004,ISO 27001,high,Provide the risk treatment plan with owner sign-off,record,EV09,Risk treatment plan and accepted risks
+HIP-002,HIPAA,high,Provide risk management actions for ePHI risks,record,EV09,Risk treatment plan and accepted risks
+SOC-002,SOC 2,high,Provide board or leadership minutes showing security oversight,record,EV10,Management and board security review minutes
+ISO-006,ISO 27001,high,Provide management review minutes,record,EV10,Management and board security review minutes
+SOC-015,SOC 2,high,Provide results of control monitoring or internal audit,record,EV11,Internal audit and control monitoring results
+ISO-005,ISO 27001,high,Provide the internal audit program and latest report,record,EV11,Internal audit and control monitoring results
+SOC-016,SOC 2,high,List control deficiencies and their remediation status,list,EV12,Corrective action and exception tracker
+ISO-007,ISO 27001,high,List nonconformities and corrective actions,list,EV12,Corrective action and exception tracker
+ISO-001,ISO 27001,high,Provide the ISMS scope statement,document,EV13,"Scope, system description and Statement of Applicability"
+ISO-003,ISO 27001,high,Provide the Statement of Applicability,document,EV13,"Scope, system description and Statement of Applicability"
+HIP-021,HIPAA,high,Show every ePHI system user has a unique ID,list,EV14,User access list with roles for in-scope systems
+SOC-022,SOC 2,high,"For sampled new users, show access was approved before grant",sample,EV15,Joiner and access change tickets
+HIP-008,HIPAA,high,Show how access to ePHI is authorized,sample,EV15,Joiner and access change tickets
+SOC-023,SOC 2,high,"For sampled leavers, show access was removed on time",sample,EV16,Leaver access removal tickets
+HIP-007,HIPAA,high,Show access ends when employment ends,sample,EV16,Leaver access removal tickets
+SOC-024,SOC 2,high,Provide the quarterly user access reviews,record,EV17,Periodic user access review
+ISO-016,ISO 27001,high,Show access rights are reviewed at planned intervals,record,EV17,Periodic user access review
+SOC-025,SOC 2,high,List privileged users with approval,list,EV18,Privileged account list and approvals
+ISO-035,ISO 27001,high,Provide the privileged access register,list,EV18,Privileged account list and approvals
+SOC-019,SOC 2,high,Provide MFA and password settings for production access,config,EV19,"SSO, MFA and password configuration"
+ISO-036,ISO 27001,high,Show secure authentication is configured,config,EV19,"SSO, MFA and password configuration"
+HIP-027,HIPAA,high,Show users are authenticated before ePHI access,config,EV19,"SSO, MFA and password configuration"
+SOC-020,SOC 2,high,Provide the inventory of in-scope assets,list,EV20,Asset and device inventory
+ISO-010,ISO 27001,high,Provide the asset register with owners,list,EV20,Asset and device inventory
+SOC-030,SOC 2,high,Show endpoint protection is deployed to all laptops,config,EV21,"Endpoint protection, disk encryption and screen lock report"
+ISO-034,ISO 27001,high,Show user devices are encrypted and locked,config,EV21,"Endpoint protection, disk encryption and screen lock report"
+ISO-037,ISO 27001,high,Show malware protection is active,config,EV21,"Endpoint protection, disk encryption and screen lock report"
+SOC-027,SOC 2,high,Provide records of wiped or destroyed media,record,EV22,Media disposal and device sanitization records
+ISO-033,ISO 27001,high,Show equipment is sanitized before disposal,record,EV22,Media disposal and device sanitization records
+HIP-019,HIPAA,high,Show ePHI media is disposed of securely,record,EV22,Media disposal and device sanitization records
+SOC-031,SOC 2,high,Provide vulnerability scans and remediation evidence,record,EV23,Vulnerability scan results and remediation tickets
+ISO-038,ISO 27001,high,Show technical vulnerabilities are remediated,record,EV23,Vulnerability scan results and remediation tickets
+SOC-033,SOC 2,high,Show security alerts are configured for production,config,EV25,Logging and alerting configuration
+ISO-041,ISO 27001,high,Show logs are produced and protected,config,EV25,Logging and alerting configuration
+HIP-025,HIPAA,high,Show audit logging on ePHI systems,config,EV25,Logging and alerting configuration
+SOC-034,SOC 2,high,Show alerts were triaged during the period,record,EV26,Log and alert review records
+ISO-042,ISO 27001,high,Show monitoring output is reviewed,record,EV26,Log and alert review records
+HIP-004,HIPAA,high,Show system activity on ePHI systems is reviewed,record,EV26,Log and alert review records
+SOC-036,SOC 2,high,Provide the incident response plan,document,EV27,Incident response plan and test
+ISO-021,ISO 27001,high,Provide the incident management procedure,document,EV27,Incident response plan and test
+SOC-035,SOC 2,high,List security events evaluated as incidents,list,EV28,Incident register with tickets and postmortems
+ISO-022,ISO 27001,high,Provide the incident log with responses,list,EV28,Incident register with tickets and postmortems
+HIP-011,HIPAA,high,Provide security incidents and their outcomes,list,EV28,Incident register with tickets and postmortems
+SOC-028,SOC 2,high,Provide firewall rules and the network diagram,config,EV29,Network and firewall configuration with diagram
+SOC-029,SOC 2,high,Show TLS is enforced for data in transit,config,EV30,Encryption in transit configuration
+HIP-028,HIPAA,high,Show ePHI is protected in transmission,config,EV30,Encryption in transit configuration
+SOC-021,SOC 2,high,Show production data stores are encrypted at rest,config,EV31,Encryption at rest and key management configuration
+HIP-024,HIPAA,high,Show ePHI is encrypted at rest,config,EV31,Encryption at rest and key management configuration
+SOC-044,SOC 2,high,Provide backup settings and success logs,config,EV32,Backup configuration and job results
+ISO-040,ISO 27001,high,Show backups run as scheduled,config,EV32,Backup configuration and job results
+HIP-012,HIPAA,high,Show retrievable copies of ePHI are created,config,EV32,Backup configuration and job results
+SOC-045,SOC 2,high,Provide the latest recovery test results,record,EV33,Restore and disaster recovery test
+ISO-024,ISO 27001,high,Show ICT readiness for continuity was tested,record,EV33,Restore and disaster recovery test
+HIP-015,HIPAA,high,Show contingency plans are tested,record,EV33,Restore and disaster recovery test
+ISO-023,ISO 27001,high,Show security is maintained during disruption,document,EV34,Business continuity and DR plan
+HIP-013,HIPAA,high,Provide the disaster recovery plan,document,EV34,Business continuity and DR plan
+SOC-043,SOC 2,high,Show capacity is monitored with thresholds,config,EV35,Capacity and availability monitoring
+ISO-039,ISO 27001,high,Provide configuration baselines,config,EV36,Hardening baseline and configuration drift report
+SOC-038,SOC 2,high,"For sampled changes, show review, testing and approval",sample,EV37,"Change tickets with review, testing and approval"
+ISO-046,ISO 27001,high,"For sampled changes, show change control was followed",sample,EV37,"Change tickets with review, testing and approval"
+SOC-039,SOC 2,high,Show code cannot reach production without review,config,EV38,Branch protection and deployment pipeline settings
+ISO-044,ISO 27001,high,Provide the secure development policy,document,EV39,Secure development standard
+ISO-045,ISO 27001,high,"Show dev, test and production are separated",config,EV40,Environment separation and test data handling
+HIP-029,HIPAA,high,Provide signed BAAs with covered entity customers,sample,EV41,Customer contracts and business associate agreements
+ISO-011,ISO 27001,high,Provide the classification scheme,document,EV42,"Privacy notice, data classification and handling rules"
+SOC-047,SOC 2,high,Show confidential data is deleted per schedule,record,EV43,Data retention schedule and deletion records
+HIP-032,HIPAA,high,Provide breach risk assessments for impermissible uses,record,EV44,Breach assessment and notification records
+HIP-033,HIPAA,high,Show covered entities are notified of breaches in time,record,EV44,Breach assessment and notification records
+SOC-041,SOC 2,high,List vendors with risk ratings,list,EV45,Vendor inventory with risk tiering
+ISO-018,ISO 27001,high,Provide the supplier register,list,EV45,Vendor inventory with risk tiering
+SOC-042,SOC 2,high,Provide vendor security reviews performed this period,record,EV46,Vendor security reviews and assurance reports
+ISO-020,ISO 27001,high,Show supplier services are monitored and reviewed,record,EV46,Vendor security reviews and assurance reports
+ISO-019,ISO 27001,high,"For sampled suppliers, show security terms in contracts",sample,EV47,Vendor contracts with security and BAA terms
+HIP-017,HIPAA,high,Provide business associate agreements with subcontractors,sample,EV47,Vendor contracts with security and BAA terms
+SOC-026,SOC 2,high,Show physical access to facilities is restricted,record,EV49,Physical access and facility security records
+ISO-032,ISO 27001,high,Provide office entry controls and visitor logs,record,EV49,Physical access and facility security records
+HIP-018,HIPAA,high,Show facility access to ePHI systems is limited,record,EV49,Physical access and facility security records
+HIP-022,HIPAA,high,Provide the emergency access procedure for ePHI,record,EV50,Emergency access procedure and test

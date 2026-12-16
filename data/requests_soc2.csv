@@ -1,0 +1,48 @@
+request_id,control_ref,wants,request
+SOC-001,CC1.1,record,Show staff acknowledged the code of conduct this period
+SOC-002,CC1.2,record,Provide board or leadership minutes showing security oversight
+SOC-003,CC1.3,document,Provide the org chart and security reporting lines
+SOC-004,CC1.4,sample,"For sampled new hires, show background check completion"
+SOC-005,CC1.4,list,List staff and their security training completion dates
+SOC-006,CC1.5,document,Show how violations of security policy are sanctioned
+SOC-007,CC2.1,record,Show how control performance data is gathered and reviewed
+SOC-008,CC2.2,document,Provide the approved security policies available to staff
+SOC-009,CC2.2,record,Show how security responsibilities and changes are told to staff
+SOC-010,CC2.3,record,Show how customers are told about security commitments and incidents
+SOC-011,CC3.1,document,Provide the system description and service commitments
+SOC-012,CC3.2,record,Provide the current annual risk assessment
+SOC-013,CC3.3,record,Show fraud scenarios were considered in the risk assessment
+SOC-014,CC3.4,record,Show significant business or system changes were risk assessed
+SOC-015,CC4.1,record,Provide results of control monitoring or internal audit
+SOC-016,CC4.2,list,List control deficiencies and their remediation status
+SOC-017,CC5.2,document,Provide technology control policies
+SOC-018,CC5.3,record,Show annual review and approval of policies
+SOC-019,CC6.1,config,Provide MFA and password settings for production access
+SOC-020,CC6.1,list,Provide the inventory of in-scope assets
+SOC-021,CC6.1,config,Show production data stores are encrypted at rest
+SOC-022,CC6.2,sample,"For sampled new users, show access was approved before grant"
+SOC-023,CC6.2,sample,"For sampled leavers, show access was removed on time"
+SOC-024,CC6.3,record,Provide the quarterly user access reviews
+SOC-025,CC6.3,list,List privileged users with approval
+SOC-026,CC6.4,record,Show physical access to facilities is restricted
+SOC-027,CC6.5,record,Provide records of wiped or destroyed media
+SOC-028,CC6.6,config,Provide firewall rules and the network diagram
+SOC-029,CC6.7,config,Show TLS is enforced for data in transit
+SOC-030,CC6.8,config,Show endpoint protection is deployed to all laptops
+SOC-031,CC7.1,record,Provide vulnerability scans and remediation evidence
+SOC-032,CC7.1,config,Show configuration drift from baselines is detected
+SOC-033,CC7.2,config,Show security alerts are configured for production
+SOC-034,CC7.2,record,Show alerts were triaged during the period
+SOC-035,CC7.3,list,List security events evaluated as incidents
+SOC-036,CC7.4,document,Provide the incident response plan
+SOC-037,CC7.5,record,Show recovery actions and lessons learned for incidents
+SOC-038,CC8.1,sample,"For sampled changes, show review, testing and approval"
+SOC-039,CC8.1,config,Show code cannot reach production without review
+SOC-040,CC9.1,document,Provide plans for handling business disruption
+SOC-041,CC9.2,list,List vendors with risk ratings
+SOC-042,CC9.2,record,Provide vendor security reviews performed this period
+SOC-043,A1.1,config,Show capacity is monitored with thresholds
+SOC-044,A1.2,config,Provide backup settings and success logs
+SOC-045,A1.3,record,Provide the latest recovery test results
+SOC-046,C1.1,document,Show how confidential data is classified
+SOC-047,C1.2,record,Show confidential data is deleted per schedule

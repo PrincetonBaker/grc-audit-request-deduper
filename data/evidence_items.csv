@@ -1,0 +1,51 @@
+evidence_id,owner_id,title
+EV01,HR,Code of conduct and signed acknowledgments
+EV02,HR,New hire roster with background checks and agreements
+EV03,HR,Security and privacy training completion
+EV04,HR,"Org chart, security roles and job descriptions"
+EV05,HR,Terminations list with exit checklists
+EV06,HR,Disciplinary policy
+EV07,GRC,Information security policy set with approvals
+EV08,GRC,Risk assessment and risk register
+EV09,GRC,Risk treatment plan and accepted risks
+EV10,GRC,Management and board security review minutes
+EV11,GRC,Internal audit and control monitoring results
+EV12,GRC,Corrective action and exception tracker
+EV13,GRC,"Scope, system description and Statement of Applicability"
+EV14,IT,User access list with roles for in-scope systems
+EV15,IT,Joiner and access change tickets
+EV16,IT,Leaver access removal tickets
+EV17,IT,Periodic user access review
+EV18,IT,Privileged account list and approvals
+EV19,IT,"SSO, MFA and password configuration"
+EV20,IT,Asset and device inventory
+EV21,IT,"Endpoint protection, disk encryption and screen lock report"
+EV22,IT,Media disposal and device sanitization records
+EV23,SEC,Vulnerability scan results and remediation tickets
+EV24,SEC,Penetration test report and fixes
+EV25,SEC,Logging and alerting configuration
+EV26,SEC,Log and alert review records
+EV27,SEC,Incident response plan and test
+EV28,SEC,Incident register with tickets and postmortems
+EV29,PLT,Network and firewall configuration with diagram
+EV30,PLT,Encryption in transit configuration
+EV31,PLT,Encryption at rest and key management configuration
+EV32,PLT,Backup configuration and job results
+EV33,PLT,Restore and disaster recovery test
+EV34,PLT,Business continuity and DR plan
+EV35,PLT,Capacity and availability monitoring
+EV36,PLT,Hardening baseline and configuration drift report
+EV37,DEV,"Change tickets with review, testing and approval"
+EV38,DEV,Branch protection and deployment pipeline settings
+EV39,DEV,Secure development standard
+EV40,DEV,Environment separation and test data handling
+EV41,LGL,Customer contracts and business associate agreements
+EV42,LGL,"Privacy notice, data classification and handling rules"
+EV43,LGL,Data retention schedule and deletion records
+EV44,LGL,Breach assessment and notification records
+EV45,FIN,Vendor inventory with risk tiering
+EV46,FIN,Vendor security reviews and assurance reports
+EV47,FIN,Vendor contracts with security and BAA terms
+EV48,OPS,External and internal security communications
+EV49,OPS,Physical access and facility security records
+EV50,OPS,Emergency access procedure and test

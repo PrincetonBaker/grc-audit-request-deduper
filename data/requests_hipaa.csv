@@ -1,0 +1,34 @@
+request_id,control_ref,wants,request
+HIP-001,164.308(a)(1)(ii)(A),record,Provide the security risk analysis covering ePHI
+HIP-002,164.308(a)(1)(ii)(B),record,Provide risk management actions for ePHI risks
+HIP-003,164.308(a)(1)(ii)(C),document,Provide the workforce sanction policy
+HIP-004,164.308(a)(1)(ii)(D),record,Show system activity on ePHI systems is reviewed
+HIP-005,164.308(a)(2),document,Identify the designated security official
+HIP-006,164.308(a)(3)(ii)(B),sample,Show workforce clearance before access to ePHI
+HIP-007,164.308(a)(3)(ii)(C),sample,Show access ends when employment ends
+HIP-008,164.308(a)(4)(ii)(B),sample,Show how access to ePHI is authorized
+HIP-009,164.308(a)(4)(ii)(C),record,Show access to ePHI is reviewed and modified
+HIP-010,164.308(a)(5)(i),list,Provide training records for the workforce
+HIP-011,164.308(a)(6)(ii),list,Provide security incidents and their outcomes
+HIP-012,164.308(a)(7)(ii)(A),config,Show retrievable copies of ePHI are created
+HIP-013,164.308(a)(7)(ii)(B),document,Provide the disaster recovery plan
+HIP-014,164.308(a)(7)(ii)(C),document,Provide the emergency mode operation plan
+HIP-015,164.308(a)(7)(ii)(D),record,Show contingency plans are tested
+HIP-016,164.308(a)(8),record,Provide the periodic security evaluation
+HIP-017,164.308(b)(1),sample,Provide business associate agreements with subcontractors
+HIP-018,164.310(a)(1),record,Show facility access to ePHI systems is limited
+HIP-019,164.310(d)(2)(i),record,Show ePHI media is disposed of securely
+HIP-020,164.310(d)(2)(iii),list,Track hardware and media that hold ePHI
+HIP-021,164.312(a)(2)(i),list,Show every ePHI system user has a unique ID
+HIP-022,164.312(a)(2)(ii),record,Provide the emergency access procedure for ePHI
+HIP-023,164.312(a)(2)(iii),config,Show sessions lock or log off automatically
+HIP-024,164.312(a)(2)(iv),config,Show ePHI is encrypted at rest
+HIP-025,164.312(b),config,Show audit logging on ePHI systems
+HIP-026,164.312(c)(1),config,Show ePHI is protected from improper alteration
+HIP-027,164.312(d),config,Show users are authenticated before ePHI access
+HIP-028,164.312(e)(1),config,Show ePHI is protected in transmission
+HIP-029,164.314(a)(1),sample,Provide signed BAAs with covered entity customers
+HIP-030,164.316(b)(1),record,Provide security policies and procedures in writing
+HIP-031,164.316(b)(2)(i),document,Show documentation is retained for six years
+HIP-032,164.402,record,Provide breach risk assessments for impermissible uses
+HIP-033,164.410,record,Show covered entities are notified of breaches in time
