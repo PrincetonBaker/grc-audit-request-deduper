@@ -12,6 +12,7 @@ Needed as: list
 
 Needed as: sample
 
+- HIPAA 164.308(a)(3)(ii)(B) (HIP-006): Show workforce clearance before access to ePHI
 - HIPAA 164.308(a)(4)(ii)(B) (HIP-008): Show how access to ePHI is authorized
 - ISO 27001 A.5.16 (ISO-014): For sampled identities, show the registration record
 - SOC 2 CC6.2 (SOC-022): For sampled new users, show access was approved before grant

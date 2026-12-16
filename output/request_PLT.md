@@ -1,6 +1,6 @@
 # Audit evidence request: Platform and Infrastructure
 
-8 items. Send each once; it is reused across frameworks.
+9 items. Send each once; it is reused across frameworks.
 
 ## EV29: Network and firewall configuration with diagram
 
@@ -21,7 +21,6 @@ Needed as: config
 Needed as: config
 
 - HIPAA 164.312(a)(2)(iv) (HIP-024): Show ePHI is encrypted at rest
-- HIPAA 164.312(c)(1) (HIP-026): Show ePHI is protected from improper alteration
 - ISO 27001 A.8.24 (ISO-043): Show how cryptography and keys are managed
 - SOC 2 CC6.1 (SOC-021): Show production data stores are encrypted at rest
 
@@ -62,3 +61,9 @@ Needed as: config
 
 - ISO 27001 A.8.9 (ISO-039): Provide configuration baselines
 - SOC 2 CC7.1 (SOC-032): Show configuration drift from baselines is detected
+
+## EV52: Data integrity controls: database write permissions, versioning and change audit
+
+Needed as: config
+
+- HIPAA 164.312(c)(1) (HIP-026): Show ePHI is protected from improper alteration

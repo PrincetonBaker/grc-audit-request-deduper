@@ -49,3 +49,5 @@ EV47,FIN,Vendor contracts with security and BAA terms
 EV48,OPS,External and internal security communications
 EV49,OPS,Physical access and facility security records
 EV50,OPS,Emergency access procedure and test
+EV51,LGL,"Legal, regulatory and contractual obligations register"
+EV52,PLT,"Data integrity controls: database write permissions, versioning and change audit"

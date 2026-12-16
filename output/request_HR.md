@@ -12,7 +12,6 @@ Needed as: record
 
 Needed as: sample
 
-- HIPAA 164.308(a)(3)(ii)(B) (HIP-006): Show workforce clearance before access to ePHI
 - ISO 27001 A.6.1 (ISO-027): For sampled hires, show screening was done
 - ISO 27001 A.6.2 (ISO-028): For sampled hires, show employment terms cover security
 - SOC 2 CC1.4 (SOC-004): For sampled new hires, show background check completion

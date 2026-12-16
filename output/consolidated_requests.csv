@@ -1,6 +1,6 @@
 owner,evidence_id,ask,frameworks,wants,check_scope,source_requests
 People Operations,EV01,Code of conduct and signed acknowledgments,SOC 2,record,,SOC-001
-People Operations,EV02,New hire roster with background checks and agreements,HIPAA; ISO 27001; SOC 2,sample,,HIP-006; ISO-027; ISO-028; SOC-004
+People Operations,EV02,New hire roster with background checks and agreements,ISO 27001; SOC 2,sample,,ISO-027; ISO-028; SOC-004
 People Operations,EV03,Security and privacy training completion,HIPAA; ISO 27001; SOC 2,list,,HIP-010; ISO-029; SOC-005
 People Operations,EV04,"Org chart, security roles and job descriptions",HIPAA; ISO 27001; SOC 2,document,,HIP-005; ISO-009; SOC-003
 People Operations,EV05,Terminations list with exit checklists,ISO 27001,sample,,ISO-031
@@ -13,7 +13,7 @@ GRC,EV11,Internal audit and control monitoring results,HIPAA; ISO 27001; SOC 2,r
 GRC,EV12,Corrective action and exception tracker,ISO 27001; SOC 2,list,,ISO-007; SOC-016
 GRC,EV13,"Scope, system description and Statement of Applicability",ISO 27001; SOC 2,document,,ISO-001; ISO-003; SOC-011
 IT and Identity,EV14,User access list with roles for in-scope systems,HIPAA,list,,HIP-021
-IT and Identity,EV15,Joiner and access change tickets,HIPAA; ISO 27001; SOC 2,sample,,HIP-008; ISO-014; SOC-022
+IT and Identity,EV15,Joiner and access change tickets,HIPAA; ISO 27001; SOC 2,sample,,HIP-006; HIP-008; ISO-014; SOC-022
 IT and Identity,EV16,Leaver access removal tickets,HIPAA; ISO 27001; SOC 2,sample,,HIP-007; ISO-017; SOC-023
 IT and Identity,EV17,Periodic user access review,HIPAA; ISO 27001; SOC 2,record,,HIP-009; ISO-016; SOC-024
 IT and Identity,EV18,Privileged account list and approvals,ISO 27001; SOC 2,list,,ISO-035; SOC-025
@@ -28,7 +28,7 @@ Security Engineering,EV27,Incident response plan and test,ISO 27001; SOC 2,docum
 Security Engineering,EV28,Incident register with tickets and postmortems,HIPAA; ISO 27001; SOC 2,list; record,yes,HIP-011; ISO-022; SOC-035; SOC-037
 Platform and Infrastructure,EV29,Network and firewall configuration with diagram,SOC 2,config,,SOC-028
 Platform and Infrastructure,EV30,Encryption in transit configuration,HIPAA; ISO 27001; SOC 2,config,,HIP-028; ISO-012; SOC-029
-Platform and Infrastructure,EV31,Encryption at rest and key management configuration,HIPAA; ISO 27001; SOC 2,config,,HIP-024; HIP-026; ISO-043; SOC-021
+Platform and Infrastructure,EV31,Encryption at rest and key management configuration,HIPAA; ISO 27001; SOC 2,config,,HIP-024; ISO-043; SOC-021
 Platform and Infrastructure,EV32,Backup configuration and job results,HIPAA; ISO 27001; SOC 2,config,,HIP-012; ISO-040; SOC-044
 Platform and Infrastructure,EV33,Restore and disaster recovery test,HIPAA; ISO 27001; SOC 2,record,,HIP-015; ISO-024; SOC-045
 Platform and Infrastructure,EV34,Business continuity and DR plan,HIPAA; ISO 27001; SOC 2,document,,HIP-013; HIP-014; ISO-023; SOC-040
@@ -38,7 +38,7 @@ Product Engineering,EV37,"Change tickets with review, testing and approval",ISO 
 Product Engineering,EV38,Branch protection and deployment pipeline settings,SOC 2,config,,SOC-039
 Product Engineering,EV39,Secure development standard,ISO 27001,document,,ISO-044
 Product Engineering,EV40,Environment separation and test data handling,ISO 27001,config,,ISO-045
-Legal and Privacy,EV41,Customer contracts and business associate agreements,HIPAA; ISO 27001,list; sample,yes,HIP-029; ISO-025
+Legal and Privacy,EV41,Customer contracts and business associate agreements,HIPAA,sample,,HIP-029
 Legal and Privacy,EV42,"Privacy notice, data classification and handling rules",ISO 27001; SOC 2,document,,ISO-011; SOC-046
 Legal and Privacy,EV43,Data retention schedule and deletion records,HIPAA; ISO 27001; SOC 2,document; record,yes,HIP-031; ISO-026; SOC-047
 Legal and Privacy,EV44,Breach assessment and notification records,HIPAA,record,,HIP-032; HIP-033
@@ -48,3 +48,5 @@ Procurement and Finance,EV47,Vendor contracts with security and BAA terms,HIPAA;
 Support and Operations,EV48,External and internal security communications,SOC 2,record,,SOC-009; SOC-010
 Support and Operations,EV49,Physical access and facility security records,HIPAA; ISO 27001; SOC 2,record,,HIP-018; ISO-032; SOC-026
 Support and Operations,EV50,Emergency access procedure and test,HIPAA,record,,HIP-022
+Legal and Privacy,EV51,"Legal, regulatory and contractual obligations register",ISO 27001,list,,ISO-025
+Platform and Infrastructure,EV52,"Data integrity controls: database write permissions, versioning and change audit",HIPAA,config,,HIP-026

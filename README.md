@@ -11,7 +11,7 @@ The company, Harborline Health, is fictional. Request wording is original and is
 ## Results
 
 <!-- results:start -->
-**126 requests became 49 asks across 9 owners** (first pass, not yet human reviewed)
+**126 requests became 51 asks across 9 owners** (first pass, not yet human reviewed)
 
 No human corrections recorded yet.
 <!-- results:end -->
@@ -35,11 +35,6 @@ python3 dedupe.py
 
 Review `output/review_sheet.csv` (low confidence first), add changes to `data/corrections.csv`, then run it again.
 
-## Status
-
-First pass. The mappings have not had a human review yet, so the numbers above may change.
-`data/open_questions.csv` lists the low-confidence calls still to be decided.
-
 ## Production changes
 
 - Track the audit period, population and sample on each request, not only the type of evidence
@@ -48,6 +43,8 @@ First pass. The mappings have not had a human review yet, so the numbers above m
 - Confirm with each auditor that reused evidence meets their testing needs
 - Add automated tests and a CI check for unmapped or unknown IDs
 
-## What I learned
+## What the build showed
 
-To be added after the mapping review.
+- Requests that sound alike can need different evidence: encryption at rest is not proof of integrity
+- A customer contract is one source of legal requirements, not the full register
+- One shared item can still need several forms of proof (a policy, a config, a sample), so those asks are flagged for a scope check

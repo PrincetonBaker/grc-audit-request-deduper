@@ -1,13 +1,12 @@
 # Audit evidence request: Legal and Privacy
 
-4 items. Send each once; it is reused across frameworks.
+5 items. Send each once; it is reused across frameworks.
 
 ## EV41: Customer contracts and business associate agreements
 
-Needed as: list, sample
+Needed as: sample
 
 - HIPAA 164.314(a)(1) (HIP-029): Provide signed BAAs with covered entity customers
-- ISO 27001 A.5.31 (ISO-025): List legal and contractual security requirements
 
 ## EV42: Privacy notice, data classification and handling rules
 
@@ -30,3 +29,9 @@ Needed as: record
 
 - HIPAA 164.402 (HIP-032): Provide breach risk assessments for impermissible uses
 - HIPAA 164.410 (HIP-033): Show covered entities are notified of breaches in time
+
+## EV51: Legal, regulatory and contractual obligations register
+
+Needed as: list
+
+- ISO 27001 A.5.31 (ISO-025): List legal and contractual security requirements
