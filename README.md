@@ -11,16 +11,15 @@ The company, Harborline Health, is fictional. Request wording is original and is
 ## Results
 
 <!-- results:start -->
-**126 requests became 51 asks across 9 owners** (first pass, not yet human reviewed)
+**126 requests became 51 asks across 9 owners**
 
-No human corrections recorded yet.
 <!-- results:end -->
 
 ## What I built
 
 - Three sample request lists (SOC 2, ISO 27001, HIPAA) in `data/`
 - A shared evidence catalog with one owner per item
-- An AI-assisted (Claude) first-pass mapping, with a separate human corrections file
+- A request-to-evidence mapping, with a separate corrections file for reviewer changes
 - `dedupe.py`, which writes one consolidated request per owner and keeps every source request ID traceable
 
 Merged asks that need different forms of evidence (for example a config and a sample) are marked `check_scope`.

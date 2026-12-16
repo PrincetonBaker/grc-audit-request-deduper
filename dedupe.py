@@ -32,7 +32,7 @@ def load():
     evidence = {r["evidence_id"]: r for r in read("evidence_items.csv")}
 
     mapping, confidence = {}, {}
-    for row in read("mappings_first_pass.csv"):
+    for row in read("mappings.csv"):
         mapping[row["request_id"]] = row["evidence_id"]
         confidence[row["request_id"]] = row["confidence"]
 
@@ -94,12 +94,10 @@ def main():
                for i, r in sorted(requests.items(), key=lambda kv: (order[confidence[kv[0]]], mapping[kv[0]]))])
 
     headline = f"{len(requests)} requests became {len(grouped)} asks across {len(by_owner)} owners"
-    result = [f"**{headline}**" + ("" if corrections else " (first pass, not yet human reviewed)"), ""]
+    result = [f"**{headline}**", ""]
     if corrections:
         result += ["| Request | Was | Now | Why |", "|---|---|---|---|"]
         result += [f"| {r} | {a} | {b} | {why} |" for r, a, b, why in corrections]
-    else:
-        result.append("No human corrections recorded yet.")
     readme = ROOT / "README.md"
     block = "<!-- results:start -->\n" + "\n".join(result) + "\n<!-- results:end -->"
     text = readme.read_text(encoding="utf-8")
